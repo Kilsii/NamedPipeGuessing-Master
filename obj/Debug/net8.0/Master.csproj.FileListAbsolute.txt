@@ -1,0 +1,14 @@
+C:\Users\Kilzi\OneDrive\Desktop\NamedPipeGuessingGame\Master\bin\Debug\net8.0\Master.exe
+C:\Users\Kilzi\OneDrive\Desktop\NamedPipeGuessingGame\Master\bin\Debug\net8.0\Master.deps.json
+C:\Users\Kilzi\OneDrive\Desktop\NamedPipeGuessingGame\Master\bin\Debug\net8.0\Master.runtimeconfig.json
+C:\Users\Kilzi\OneDrive\Desktop\NamedPipeGuessingGame\Master\bin\Debug\net8.0\Master.dll
+C:\Users\Kilzi\OneDrive\Desktop\NamedPipeGuessingGame\Master\bin\Debug\net8.0\Master.pdb
+C:\Users\Kilzi\OneDrive\Desktop\NamedPipeGuessingGame\Master\obj\Debug\net8.0\Master.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kilzi\OneDrive\Desktop\NamedPipeGuessingGame\Master\obj\Debug\net8.0\Master.AssemblyInfoInputs.cache
+C:\Users\Kilzi\OneDrive\Desktop\NamedPipeGuessingGame\Master\obj\Debug\net8.0\Master.AssemblyInfo.cs
+C:\Users\Kilzi\OneDrive\Desktop\NamedPipeGuessingGame\Master\obj\Debug\net8.0\Master.csproj.CoreCompileInputs.cache
+C:\Users\Kilzi\OneDrive\Desktop\NamedPipeGuessingGame\Master\obj\Debug\net8.0\Master.dll
+C:\Users\Kilzi\OneDrive\Desktop\NamedPipeGuessingGame\Master\obj\Debug\net8.0\refint\Master.dll
+C:\Users\Kilzi\OneDrive\Desktop\NamedPipeGuessingGame\Master\obj\Debug\net8.0\Master.pdb
+C:\Users\Kilzi\OneDrive\Desktop\NamedPipeGuessingGame\Master\obj\Debug\net8.0\Master.genruntimeconfig.cache
+C:\Users\Kilzi\OneDrive\Desktop\NamedPipeGuessingGame\Master\obj\Debug\net8.0\ref\Master.dll
